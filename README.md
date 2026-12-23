@@ -1,20 +1,25 @@
 # Hi, I'm Amina 👋
 
-I'm a frontend developer based in Algeria. I turn ideas into web experiences with a clear identity, thoughtful details, and simple user journeys.
+**Frontend Developer · Algeria**
 
-I build storefronts, dashboards, and personal web projects. I enjoy shaping the whole experience—from the visual concept and animations to responsive interfaces and how people move through a site.
+I turn ideas into clear, responsive web experiences. I care about visual identity, thoughtful interactions, and the small details that make a site easier to use.
 
-AI is part of my workflow: I use it to explore ideas, break down tasks, and work through implementations, then test and refine the result.
+I design and build storefronts, dashboards, and personal web projects—from the first visual concept to deployment. I enjoy finding practical ways to bring an idea to life, listening to feedback, and refining the experience.
+
+AI is part of my development workflow: I use it to explore ideas, break down tasks, and work through implementations, then test and refine the result.
 
 ### Tools & tech
 
 - **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS
 - **Data & media:** Firebase, PostgreSQL, Prisma, Cloudinary
-- **Site improvement:** responsive design, SEO, GA4; learning Google Search Console
-- **Workflow:** Git, GitHub, Vercel, AI development tools
+- **Development & deployment:** Git, GitHub, Vercel, Cloudflare Workers
+- **Site improvement:** responsive design, performance, SEO, GA4; learning Google Search Console
 
-### A bit about me
+Outside of coding, I enjoy chess, visual design, and learning by building.
 
-I enjoy chess, visual ideas, and learning by building. I'm looking for a junior frontend role where I can contribute, exchange ideas, and keep growing.
+### Get in touch
 
-[Explore my portfolio](https://amina-portflio.vercel.app/) · [Get in touch](mailto:amina.dev888@gmail.com)
+I'm open to junior frontend opportunities and project collaborations.
+
+**Email:** [amina.dev888@gmail.com](mailto:amina.dev888@gmail.com)  
+**Portfolio:** [amina-portflio.vercel.app](https://amina-portflio.vercel.app/)
