@@ -1,6 +1,6 @@
 # Hi, I'm Amina 👋
 
-**Frontend Developer · Algeria**
+**Frontend Developer · 
 
 I turn ideas into clear, responsive web experiences. I care about visual identity, thoughtful interactions, and the small details that make a site easier to use.
 
