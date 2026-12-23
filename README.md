@@ -1,26 +1,36 @@
-# Hi, I'm Amina 👋
+# Amina · Développeuse front-end
 
-I'm a frontend developer who enjoys turning ideas into web experiences people can actually use.
+**Basée en Algérie · Ouverte aux opportunités junior**
 
-I care about the details behind a good interface: clear navigation, responsive pages, visual consistency, and interactions that make complex features feel simple.
+[Portfolio](https://amina-portflio.vercel.app/) · [Contact](mailto:amina.dev888@gmail.com)
 
-I've worked on storefronts, admin dashboards, and a wallpaper platform where people can explore and interact with content. My work has involved connecting interfaces to Firebase and API routes, as well as improving performance and SEO.
+Je transforme des idées en interfaces claires, responsives et soignées avec **React, Next.js et TypeScript**. J’aime relier le concept, l’identité visuelle et les interactions pour créer une expérience simple à utiliser.
 
-I use AI tools regularly in my development workflow to explore ideas, work through code, and learn new approaches. I review and refine what I build along the way.
+Mes projets personnels me permettent de travailler sur des boutiques, des tableaux de bord et des sites de contenu, de la première idée à la mise en ligne. J’intègre l’IA à mon processus de recherche, de prototypage et d’itération, tout en développant ma compréhension du code et mes choix d’interface.
 
----
+## Projets sélectionnés
 
-### Tools & tech
+| Projet | Ma contribution | Découvrir |
+| --- | --- | --- |
+| **FishYourStyle** | Ma marque personnelle : identité visuelle, logo 3D, boutique, administration et synchronisation des commandes vers Sheets. | [Site](https://fishyourstyle.vercel.app/) · [Présentation](https://github.com/amina23aks/Fish-your-style-showcase) |
+| **213 RUN** | Un concept pour les runners : direction visuelle, looks, boutique et section RUN CLUB. | [Site](https://run213.vercel.app/) · [Présentation](https://github.com/amina23aks/run213-showcase) |
+| **USMA — Prototype** | Interface éditoriale, actualités, matchs et gestion du contenu. Initiative personnelle non officielle. | [Site](https://usma-site.vercel.app/) · [Code](https://github.com/amina23aks/usma-site) |
+| **Luca Castello** | Conception et réalisation du front-end : catalogue, interactions et administration locale de démonstration. | [Démo](https://luca-eight-phi.vercel.app/home) · [Code](https://github.com/amina23aks/luca) |
 
-- **Frontend:** Next.js, React, TypeScript, JavaScript, Tailwind CSS
-- **Data & media:** Firebase, API routes, Cloudinary
-- **Site improvement:** responsive design, performance, SEO, GA4, Google Search Console
-- **AI-assisted development:** ChatGPT, Codex
+Les boutiques sont mes projets de marques personnelles. USMA et Luca sont des prototypes indépendants, sans affiliation officielle ; la démo Luca n’effectue aucun paiement ni commande réelle.
 
----
+## Technologies utilisées
 
-### A bit about me
+- **Front-end :** React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS.
+- **Services & données :** Firebase, PostgreSQL / Neon, Prisma, NextAuth, Cloudinary.
+- **Mise en ligne & outils :** Git, GitHub, Vercel, Cloudflare Workers, Docker — bases.
+- **Amélioration des sites :** responsive design, SEO, événements GA4 et automatisation Google Sheets avec Apps Script. Search Console : en apprentissage.
 
-- ♟️ Outside of coding, I enjoy playing chess and solving logic problems.
-- 🌱 I'm curious and like learning new things by building them.
+Mon objectif professionnel reste le **développement front-end**. Je continue à améliorer mes interfaces, à explorer de nouvelles idées de sites et à affiner ma méthode de travail avec l’IA.
 
+## Formation
+
+- **BTS en informatique, option Développement web et mobile** — avril 2025, Institut national de l’audiovisuel, Ouled Fayet. Formation de 30 mois après le baccalauréat.
+- **[Les principes fondamentaux du marketing digital](https://skillshop.exceedlms.com/student/collection/1830723)** — Google Skillshop, formation terminée. J’en applique progressivement les notions à mes marques.
+
+♟️ En dehors du code, j’aime les échecs. Dans mes projets, je prends le temps de comparer les options, de clarifier les priorités et d’affiner les détails.
