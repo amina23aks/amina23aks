@@ -22,4 +22,4 @@ Outside of coding, I enjoy chess, visual design, and learning by building.
 I'm open to junior frontend opportunities and project collaborations.
 
 **Email:** [amina.dev888@gmail.com](mailto:amina.dev888@gmail.com)  
-**Portfolio:** [amina-portflio.vercel.app](https://amina-portflio.vercel.app/)
+**Portfolio:** [amina-portfolio8.vercel.app](https://amina-portfolio8.vercel.app/)
